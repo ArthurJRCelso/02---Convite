@@ -1,0 +1,70 @@
+main {
+    width: clamp(420px, 66vw, 820px);
+    background-color: var(--shape-body);
+    border-radius: 12px;
+
+    padding: 5rem 8.12rem;
+
+    & h1 {
+        font: var(--heading-md);
+    }
+
+    & fieldset {
+        border: none;
+        margin-top: 2.5rem;
+
+        & legend {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            font: var(--heading-sm);
+        }
+
+        & legend img {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    & .input-wrapper {
+        display: flex;
+        gap: 12px;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 1rem;
+
+        & input[type="date"]::-webkit-calendar-picker-indicator,
+        & input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+            display: none;
+            -webkit-appearance: none;
+    }
+
+
+        & input {
+            height: 3rem;
+            padding-inline: 1rem;
+            border: 1px solid var(--input-stroke);
+        }
+    }
+
+    & .start-end {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 0;
+
+        & input {
+            text-transform: uppercase;
+            color: var(--input-placeholder);
+        }
+    }
+
+    & .emailPhone {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+
+}

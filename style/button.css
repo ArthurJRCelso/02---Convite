@@ -1,0 +1,25 @@
+footer {
+    display: flex;
+    justify-content: right;
+    margin-top: 3rem;
+
+    & button {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        border-radius: 8px;
+        background-color: var(--brand-dark);
+        color: var(--text-heading);
+        border: none;
+        padding: 13px 20px;
+        width: 177px;
+        height: 48px;
+        cursor: pointer;
+        font: var(--body-md);
+
+        & img {
+            width: 20px;
+            height: 20px;
+        }
+    }
+}
