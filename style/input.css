@@ -46,10 +46,10 @@ main textarea {
 
 
     & input[type="radio"] {
-        visibility: hidden;
-        width: 100%;
         opacity: 0;
-        display: none;
+        width: 100%;
+       
+        
 
         &:checked + label {
             background-color: var(--input-stroke);
